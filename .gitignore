@@ -1,0 +1,19 @@
+# Variables de entorno (contiene contraseñas)
+.env
+
+# Dependencias de Node.js
+nod_modules/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Archivos del sistema
+
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
